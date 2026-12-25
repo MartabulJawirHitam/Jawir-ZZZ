@@ -33,7 +33,8 @@
 
 ## World
 - Instant Win
-- Enemy Modifiers
+- Harmless Enemies
+- Always Stun
 - Global Speed
 - Auto Dialogs
 - Auto Skip
